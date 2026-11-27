@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Task background",
+    "description": "Give each conversation task its own blurred background, with a shared library for uploading and managing images.",
+    "detail": "docs/DETAIL.md"
+  }
+}

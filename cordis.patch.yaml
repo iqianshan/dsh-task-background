@@ -1,0 +1,4 @@
+# Add the per-task background bundle to the composed DSH profile.
+- insert:
+    - id: dsh-task-background
+      name: dsh-task-background
