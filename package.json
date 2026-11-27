@@ -1,6 +1,6 @@
 {
   "name": "dsh-task-background",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Per-task conversation backgrounds with a shared image library, blur controls, and a dedicated DeepSeek Harness settings section.",
   "author": "谦山",
   "license": "MIT",
