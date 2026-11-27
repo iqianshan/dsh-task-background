@@ -58,5 +58,13 @@
   },
   "dependencies": {
     "@deepseek-ai/dsh-home-paths": "0.2.2-rc.5"
-  }
+  },
+  "repository": {
+  "type": "git",
+  "url": "git+https://github.com/iqianshan/dsh-task-background.git"
+},
+"homepage": "https://github.com/iqianshan/dsh-task-background#readme",
+"bugs": {
+  "url": "https://github.com/iqianshan/dsh-task-background/issues"
+}
 }
