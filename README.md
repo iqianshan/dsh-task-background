@@ -2,6 +2,11 @@
 
 为 DeepSeek Harness 的每个对话任务独立设置背景图片。插件不替换会话、消息或输入框组件，而是通过官方 additive slots 添加背景层、图片按钮和设置模块。
 
+<img width="724" height="628" alt="ScreenShot_2026-11-28_105936_573@2x" src="https://github.com/user-attachments/assets/667ca360-1781-4e34-b837-abcbcffa8991" />
+<img width="1062" height="596" alt="ScreenShot_2026-11-28_105737_429@2x" src="https://github.com/user-attachments/assets/c204447c-8166-425b-9d4b-bdba1080cd4f" />
+<img width="1076" height="658" alt="ScreenShot_2026-11-28_105831_767@2x" src="https://github.com/user-attachments/assets/3183a763-8720-4281-98fb-15452f9a9934" />
+
+
 ## 功能
 
 - **逐任务背景**：当前主会话任务的选择不影响其他对话；新任务默认使用原始背景。右侧嵌入式子会话不显示独立入口，子任务打开为主会话后可单独设置。
